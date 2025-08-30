@@ -1,0 +1,22 @@
+# Core Solana libraries
+solders>=0.20.0
+solana>=0.30.0
+
+# HTTP requests
+requests>=2.28.0
+
+# JSON and data handling
+typing-extensions>=4.5.0
+pydantic>=2.0.0
+
+# Encoding
+base58>=2.1.0
+
+# Cryptography
+cryptography>=40.0.0
+
+# Logging
+loguru>=0.7.0
+
+# Configuration
+python-dotenv>=1.0.0
